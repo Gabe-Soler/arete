@@ -1,0 +1,515 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		307049A393F029E6CBCF28A7 /* AreteTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7300B6A64874F4BE4D52A912 /* AreteTheme.swift */; };
+		6BAE57057C009F21DBDF076B /* AreteModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A52337480FC78457C042106 /* AreteModels.swift */; };
+		A5E109182CF63A3282485DD7 /* StarterLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A14A0AF768E27FE5B731E27B /* StarterLibrary.swift */; };
+		81E8F0CAF70F7F2ADC37A827 /* GroceryAggregator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 779C852B876AC0DE6344EA87 /* GroceryAggregator.swift */; };
+		9B5157CAAF1B92983CE7AF21 /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CCD5F4AED955223F02D4F81 /* CalendarService.swift */; };
+		E15C6D5680A0CEC6FBEBBBC5 /* AreteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F203E279A2C63A233A56799 /* AreteStore.swift */; };
+		58096C252AFE369CCF939659 /* AreteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3943401BD64978B957BBDB3 /* AreteApp.swift */; };
+		EA16310721D57D95050092A3 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9A6435B16C8F84D0AD68D15 /* RootTabView.swift */; };
+		6C8BB50A4A6CADBC4B6B6F12 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A7E37DC3C71B7FB46E7C2DC /* TodayView.swift */; };
+		E44BBFDD78BE2738F38BC422 /* TrainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6B74C43AB078F6F5ED1E7BD /* TrainView.swift */; };
+		F4AD5AE84749246B98ACBF66 /* ActiveWorkoutSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D83C9738DCFCFC84890E4A4A /* ActiveWorkoutSheet.swift */; };
+		FD0CFF87420192846B38A299 /* MealsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 170671892B87D425D2782C63 /* MealsView.swift */; };
+		C68EEEAD919CA0DBE8343DCD /* MealEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B785610F44312568B8F322D0 /* MealEditorSheet.swift */; };
+		0C28CDFAF3FD962D197AB3CE /* ShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 546CBAC96269D971D6615489 /* ShopView.swift */; };
+		F9EEB6EE12CC718ED404D003 /* SettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF93A8F615A8832C563E3E6E /* SettingsSheet.swift */; };
+		CE5A8B9C2022AA208559D4EC /* AreteComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 801D16E71A33F4F5FFDF98E1 /* AreteComponents.swift */; };
+		547018F2FE1A75C17604155C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 194B12C86FB80661F8EAA9A0 /* Assets.xcassets */; };
+		3413FD2F61D3DA5E9D162C6C /* AreteTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7300B6A64874F4BE4D52A912 /* AreteTheme.swift */; };
+		96A90A7B657F0CC7D8FF55C0 /* AreteModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A52337480FC78457C042106 /* AreteModels.swift */; };
+		CC86EEE280ED70BF857BDE61 /* StarterLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A14A0AF768E27FE5B731E27B /* StarterLibrary.swift */; };
+		0950EEF50B5BE5614E44D434 /* GroceryAggregator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 779C852B876AC0DE6344EA87 /* GroceryAggregator.swift */; };
+		CAB6C244D3B1F3ABCA39BB53 /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CCD5F4AED955223F02D4F81 /* CalendarService.swift */; };
+		F0ADBF4B5E92F9D02E5D87C2 /* AreteWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3616156E07A24059A91BAC /* AreteWidgetsBundle.swift */; };
+		F43FABB15BE6389082C033B8 /* TodayFocusWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5CFCCEDEE06DA9DCCD070AC /* TodayFocusWidget.swift */; };
+		9D21F33CD108F7D17EBDE2FB /* AreteWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F062F8DC7F3617A44009D189 /* AreteWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6DB7D29BE116AEA60EAB298A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3B5364FCC730B56D836CBADE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 32B4A30D90A9F3E04B0A4E5B;
+			remoteInfo = AreteWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		453011B99D61C57826C25307 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9D21F33CD108F7D17EBDE2FB /* AreteWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		7300B6A64874F4BE4D52A912 /* AreteTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AreteTheme.swift"; path = "Shared/Theme/AreteTheme.swift"; sourceTree = SOURCE_ROOT; };
+		6A52337480FC78457C042106 /* AreteModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AreteModels.swift"; path = "Shared/Models/AreteModels.swift"; sourceTree = SOURCE_ROOT; };
+		A14A0AF768E27FE5B731E27B /* StarterLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StarterLibrary.swift"; path = "Shared/Models/StarterLibrary.swift"; sourceTree = SOURCE_ROOT; };
+		779C852B876AC0DE6344EA87 /* GroceryAggregator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GroceryAggregator.swift"; path = "Shared/Services/GroceryAggregator.swift"; sourceTree = SOURCE_ROOT; };
+		5CCD5F4AED955223F02D4F81 /* CalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CalendarService.swift"; path = "Shared/Services/CalendarService.swift"; sourceTree = SOURCE_ROOT; };
+		6F203E279A2C63A233A56799 /* AreteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AreteStore.swift"; path = "Shared/Models/AreteStore.swift"; sourceTree = SOURCE_ROOT; };
+		F3943401BD64978B957BBDB3 /* AreteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AreteApp.swift"; path = "Arete/AreteApp.swift"; sourceTree = SOURCE_ROOT; };
+		E9A6435B16C8F84D0AD68D15 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RootTabView.swift"; path = "Arete/Views/RootTabView.swift"; sourceTree = SOURCE_ROOT; };
+		2A7E37DC3C71B7FB46E7C2DC /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TodayView.swift"; path = "Arete/Views/TodayView.swift"; sourceTree = SOURCE_ROOT; };
+		C6B74C43AB078F6F5ED1E7BD /* TrainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TrainView.swift"; path = "Arete/Views/TrainView.swift"; sourceTree = SOURCE_ROOT; };
+		D83C9738DCFCFC84890E4A4A /* ActiveWorkoutSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ActiveWorkoutSheet.swift"; path = "Arete/Views/ActiveWorkoutSheet.swift"; sourceTree = SOURCE_ROOT; };
+		170671892B87D425D2782C63 /* MealsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MealsView.swift"; path = "Arete/Views/MealsView.swift"; sourceTree = SOURCE_ROOT; };
+		B785610F44312568B8F322D0 /* MealEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MealEditorSheet.swift"; path = "Arete/Views/MealEditorSheet.swift"; sourceTree = SOURCE_ROOT; };
+		546CBAC96269D971D6615489 /* ShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ShopView.swift"; path = "Arete/Views/ShopView.swift"; sourceTree = SOURCE_ROOT; };
+		FF93A8F615A8832C563E3E6E /* SettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsSheet.swift"; path = "Arete/Views/SettingsSheet.swift"; sourceTree = SOURCE_ROOT; };
+		801D16E71A33F4F5FFDF98E1 /* AreteComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AreteComponents.swift"; path = "Arete/Views/Components/AreteComponents.swift"; sourceTree = SOURCE_ROOT; };
+		0A3616156E07A24059A91BAC /* AreteWidgetsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AreteWidgetsBundle.swift"; path = "AreteWidgets/AreteWidgetsBundle.swift"; sourceTree = SOURCE_ROOT; };
+		F5CFCCEDEE06DA9DCCD070AC /* TodayFocusWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TodayFocusWidget.swift"; path = "AreteWidgets/TodayFocusWidget.swift"; sourceTree = SOURCE_ROOT; };
+		194B12C86FB80661F8EAA9A0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "Arete/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		94448544CED79300E762D86D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "Arete/Info.plist"; sourceTree = SOURCE_ROOT; };
+		6CC9D7B507F46ED3D29A4767 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "AreteWidgets/Info.plist"; sourceTree = SOURCE_ROOT; };
+		2221A675D9EEB523EA1FD434 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = "README.md"; path = "README.md"; sourceTree = SOURCE_ROOT; };
+		50C198DB40077F2E56A694E7 /* Arete.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Arete.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F062F8DC7F3617A44009D189 /* AreteWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AreteWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		748672F1E636E5B1BD72502F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		172ADF57385A882C00009A82 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		393BB25341E0014E503D90C6 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				801D16E71A33F4F5FFDF98E1 /* AreteComponents.swift */,
+			);
+			name = "Components";
+			sourceTree = "<group>";
+		};
+		9D4AD28E23E5258DD2B12304 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D83C9738DCFCFC84890E4A4A /* ActiveWorkoutSheet.swift */,
+				393BB25341E0014E503D90C6 /* Components */,
+				B785610F44312568B8F322D0 /* MealEditorSheet.swift */,
+				170671892B87D425D2782C63 /* MealsView.swift */,
+				E9A6435B16C8F84D0AD68D15 /* RootTabView.swift */,
+				FF93A8F615A8832C563E3E6E /* SettingsSheet.swift */,
+				546CBAC96269D971D6615489 /* ShopView.swift */,
+				2A7E37DC3C71B7FB46E7C2DC /* TodayView.swift */,
+				C6B74C43AB078F6F5ED1E7BD /* TrainView.swift */,
+			);
+			name = "Views";
+			sourceTree = "<group>";
+		};
+		246B5F46E67E9157F8F2187E /* Arete */ = {
+			isa = PBXGroup;
+			children = (
+				F3943401BD64978B957BBDB3 /* AreteApp.swift */,
+				194B12C86FB80661F8EAA9A0 /* Assets.xcassets */,
+				94448544CED79300E762D86D /* Info.plist */,
+				9D4AD28E23E5258DD2B12304 /* Views */,
+			);
+			name = "Arete";
+			sourceTree = "<group>";
+		};
+		A2458CF5215871428EC64935 /* AreteWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				0A3616156E07A24059A91BAC /* AreteWidgetsBundle.swift */,
+				6CC9D7B507F46ED3D29A4767 /* Info.plist */,
+				F5CFCCEDEE06DA9DCCD070AC /* TodayFocusWidget.swift */,
+			);
+			name = "AreteWidgets";
+			sourceTree = "<group>";
+		};
+		825887E585E1CF2F0A6D2F21 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6A52337480FC78457C042106 /* AreteModels.swift */,
+				6F203E279A2C63A233A56799 /* AreteStore.swift */,
+				A14A0AF768E27FE5B731E27B /* StarterLibrary.swift */,
+			);
+			name = "Models";
+			sourceTree = "<group>";
+		};
+		B641450F8816D097A9576854 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				5CCD5F4AED955223F02D4F81 /* CalendarService.swift */,
+				779C852B876AC0DE6344EA87 /* GroceryAggregator.swift */,
+			);
+			name = "Services";
+			sourceTree = "<group>";
+		};
+		952636D812BE8358FB5596F7 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				7300B6A64874F4BE4D52A912 /* AreteTheme.swift */,
+			);
+			name = "Theme";
+			sourceTree = "<group>";
+		};
+		6C372D45EFF0CAABF060FFA4 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				825887E585E1CF2F0A6D2F21 /* Models */,
+				B641450F8816D097A9576854 /* Services */,
+				952636D812BE8358FB5596F7 /* Theme */,
+			);
+			name = "Shared";
+			sourceTree = "<group>";
+		};
+		FF882347E2D9945705F79BED /* ROOT */ = {
+			isa = PBXGroup;
+			children = (
+				246B5F46E67E9157F8F2187E /* Arete */,
+				A2458CF5215871428EC64935 /* AreteWidgets */,
+				2221A675D9EEB523EA1FD434 /* README.md */,
+				6C372D45EFF0CAABF060FFA4 /* Shared */,
+				739D35E29E336F785C87FD67 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		739D35E29E336F785C87FD67 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				50C198DB40077F2E56A694E7 /* Arete.app */,
+				F062F8DC7F3617A44009D189 /* AreteWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9D11F828C005DF03E92B6A1B /* Arete */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7AB001CFBFC12398642DE12 /* Build configuration list for PBXNativeTarget "Arete" */;
+			buildPhases = (
+				DA8C34708EB76206DDE9E2C2 /* Sources */,
+				748672F1E636E5B1BD72502F /* Frameworks */,
+				7414D151ED942669C5BAD4DB /* Resources */,
+				453011B99D61C57826C25307 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				37A0D06577AC186E34D3E07B /* PBXTargetDependency */,
+			);
+			name = Arete;
+			productName = Arete;
+			productReference = 50C198DB40077F2E56A694E7 /* Arete.app */;
+			productType = "com.apple.product-type.application";
+		};
+		32B4A30D90A9F3E04B0A4E5B /* AreteWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C43E974E861236C42FB469CE /* Build configuration list for PBXNativeTarget "AreteWidgets" */;
+			buildPhases = (
+				A31513900E98C7D55C0E436E /* Sources */,
+				172ADF57385A882C00009A82 /* Frameworks */,
+				2D4EFBFDE6AC1B3A94BFCAE8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AreteWidgets;
+			productName = AreteWidgets;
+			productReference = F062F8DC7F3617A44009D189 /* AreteWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3B5364FCC730B56D836CBADE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					9D11F828C005DF03E92B6A1B = {
+						CreatedOnToolsVersion = 27.3;
+					};
+					32B4A30D90A9F3E04B0A4E5B = {
+						CreatedOnToolsVersion = 27.3;
+					};
+				};
+			};
+			buildConfigurationList = D4590AA218063792845614E3 /* Build configuration list for PBXProject "Arete" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FF882347E2D9945705F79BED;
+			productRefGroup = 739D35E29E336F785C87FD67 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9D11F828C005DF03E92B6A1B /* Arete */,
+				32B4A30D90A9F3E04B0A4E5B /* AreteWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7414D151ED942669C5BAD4DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				547018F2FE1A75C17604155C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2D4EFBFDE6AC1B3A94BFCAE8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DA8C34708EB76206DDE9E2C2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				307049A393F029E6CBCF28A7 /* AreteTheme.swift in Sources */,
+				6BAE57057C009F21DBDF076B /* AreteModels.swift in Sources */,
+				A5E109182CF63A3282485DD7 /* StarterLibrary.swift in Sources */,
+				81E8F0CAF70F7F2ADC37A827 /* GroceryAggregator.swift in Sources */,
+				9B5157CAAF1B92983CE7AF21 /* CalendarService.swift in Sources */,
+				E15C6D5680A0CEC6FBEBBBC5 /* AreteStore.swift in Sources */,
+				58096C252AFE369CCF939659 /* AreteApp.swift in Sources */,
+				EA16310721D57D95050092A3 /* RootTabView.swift in Sources */,
+				6C8BB50A4A6CADBC4B6B6F12 /* TodayView.swift in Sources */,
+				E44BBFDD78BE2738F38BC422 /* TrainView.swift in Sources */,
+				F4AD5AE84749246B98ACBF66 /* ActiveWorkoutSheet.swift in Sources */,
+				FD0CFF87420192846B38A299 /* MealsView.swift in Sources */,
+				C68EEEAD919CA0DBE8343DCD /* MealEditorSheet.swift in Sources */,
+				0C28CDFAF3FD962D197AB3CE /* ShopView.swift in Sources */,
+				F9EEB6EE12CC718ED404D003 /* SettingsSheet.swift in Sources */,
+				CE5A8B9C2022AA208559D4EC /* AreteComponents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A31513900E98C7D55C0E436E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3413FD2F61D3DA5E9D162C6C /* AreteTheme.swift in Sources */,
+				96A90A7B657F0CC7D8FF55C0 /* AreteModels.swift in Sources */,
+				CC86EEE280ED70BF857BDE61 /* StarterLibrary.swift in Sources */,
+				0950EEF50B5BE5614E44D434 /* GroceryAggregator.swift in Sources */,
+				CAB6C244D3B1F3ABCA39BB53 /* CalendarService.swift in Sources */,
+				F0ADBF4B5E92F9D02E5D87C2 /* AreteWidgetsBundle.swift in Sources */,
+				F43FABB15BE6389082C033B8 /* TodayFocusWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		37A0D06577AC186E34D3E07B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 32B4A30D90A9F3E04B0A4E5B /* AreteWidgets */;
+			targetProxy = 6DB7D29BE116AEA60EAB298A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D4BD90D1C0A9A66F15F0529A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D27B295F2AAB5D965247E401 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5DC1F290BCB14EFDE0043240 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Arete/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.gabrielsoler.arete;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FF611257392785AA8598A25B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Arete/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.gabrielsoler.arete;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		82860C262C0FEF8C7BDD0AD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AreteWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.gabrielsoler.arete.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		41E3A4EF6F66789AF4EB321C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AreteWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.gabrielsoler.arete.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D4590AA218063792845614E3 /* Build configuration list for PBXProject "Arete" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4BD90D1C0A9A66F15F0529A /* Debug */,
+				D27B295F2AAB5D965247E401 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7AB001CFBFC12398642DE12 /* Build configuration list for PBXNativeTarget "Arete" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5DC1F290BCB14EFDE0043240 /* Debug */,
+				FF611257392785AA8598A25B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C43E974E861236C42FB469CE /* Build configuration list for PBXNativeTarget "AreteWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82860C262C0FEF8C7BDD0AD9 /* Debug */,
+				41E3A4EF6F66789AF4EB321C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3B5364FCC730B56D836CBADE /* Project object */;
+}
